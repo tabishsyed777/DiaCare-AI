@@ -43,3 +43,49 @@ Set the secret in Supabase project settings instead if you do not use the CLI. N
 
 ## Needs clinician review before any real use
 Reference ranges, the 70 mg/dL low flag, unit conversions, validation limits, wording of the Ayurveda/yoga sections, and the report text.
+
+---
+
+## Architecture & Repository Map
+
+```mermaid
+flowchart TD
+    root["DiaCare-AI"]
+    root --> n0["css/ (14 files): Stylesheets"]
+    root --> n1["js/ (9 files): Client-side scripts"]
+    root --> n2["supabase/ (5 files): Supabase schema"]
+    root --> n3["images/ (3 files): Images"]
+    root --> n4[".gitattributes: Project file"]
+    root --> n5["index.html: Web application entry page"]
+```
+
+## Project Overview
+
+| Attribute | Details |
+| --- | --- |
+| **Repository** | `DiaCare-AI` |
+| **Status** | Active repository |
+| **Files (tracked scope)** | 35 |
+| **Primary Languages** | CSS (8), JavaScript (7), SQL (3), JavaScript (ESM) (2) |
+| **Tests** | None detected |
+| **CI / Workflows** | Not configured |
+| **License** | Not specified |
+
+## Repository Structure
+
+| Path | Type | Files | Purpose |
+| --- | --- | ---: | --- |
+| `css/` | Directory | 14 | Stylesheets |
+| `images/` | Directory | 3 | Images and screenshots |
+| `js/` | Directory | 9 | Client-side scripts |
+| `supabase/` | Directory | 5 | Supabase schema and configuration |
+| `.gitattributes` | File | 1 | Project file |
+| `.gitignore` | File | 1 | Git ignore rules |
+| `index.html` | File | 1 | Web application entry page |
+| `README.md` | File | 1 | Project documentation |
+
+## Quick Reference Commands
+
+| Task | Command |
+| --- | --- |
+| **Local preview** | `python3 -m http.server 8000` |
